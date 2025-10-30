@@ -1,0 +1,8 @@
+{
+  "sampleKey": "sampleValue",
+  "anotherKey": [1, 2, 3, 4, 5],
+  "nestedObject": {
+    "key1": "value1",
+    "key2": "value2"
+  }
+}

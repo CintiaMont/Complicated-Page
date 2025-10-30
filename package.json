@@ -1,0 +1,17 @@
+{
+  "name": "cypress-web-test",
+  "version": "1.0.0",
+  "description": "A project to test a web page using Cypress",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress open",
+    "test:headless": "cypress run"
+  },
+  "dependencies": {
+    "cypress": "^12.0.0"
+  },
+  "devDependencies": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

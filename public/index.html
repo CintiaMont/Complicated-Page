@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cypress Web Test</title>
+</head>
+<body>
+    <h1>Welcome to Cypress Web Test</h1>
+    <p>This is a sample web page for testing with Cypress.</p>
+    <button id="test-button">Click Me!</button>
+    <div id="result"></div>
+
+    <script>
+        document.getElementById('test-button').addEventListener('click', function() {
+            document.getElementById('result').innerText = 'Button Clicked!';
+        });
+    </script>
+</body>
+</html>
